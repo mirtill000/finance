@@ -1,0 +1,16 @@
+{
+  "name": "Family Finance Dashboard PRO",
+  "short_name": "Family Finance",
+  "description": "Bilancio familiare: entrate, uscite, conti, obiettivi e previsioni. Tutti i dati restano sul dispositivo.",
+  "lang": "it",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0f1a",
+  "theme_color": "#0d1420",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
